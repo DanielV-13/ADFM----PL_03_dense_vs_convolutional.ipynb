@@ -3,3 +3,4 @@
 <img width="2400" height="1792" alt="Figura 2  Las dos fórmulas de la convolución" src="https://github.com/user-attachments/assets/3497eb0f-eccf-42ff-822f-c5ccf128d8e7" />
 
 <img width="2752" height="1536" alt="Figura 3  Arquitectura de las dos redes del cuaderno" src="https://github.com/user-attachments/assets/79bb4cf4-4c12-45ef-b265-a904d81d08ed" />
+<img width="2752" height="1536" alt="Figura 4  Equivarianza e invarianza a traslaciones en una CNN" src="https://github.com/user-attachments/assets/5438dc22-343f-43ae-be35-3cfd534eaacd" />
